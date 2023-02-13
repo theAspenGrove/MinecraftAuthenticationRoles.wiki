@@ -1,4 +1,5 @@
-```API-token: ""
+```
+API-token: ""
 debug: false
 roles-to-sync:
   TwitchFollower:
